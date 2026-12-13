@@ -18,4 +18,4 @@ URL directa a un fichero:
 https://raw.githubusercontent.com/cansi22/logos/main/<ruta>
 ```
 
-Por ejemplo, el registro DNS BIMI (`default._bimi`) apunta con `l=` a la URL del SVG.
+Para BIMI, el registro DNS `default._bimi.<dominio>` tendría que apuntar con `l=` a la URL del SVG. A 13/12/2026 ningún dominio (cansi.es, satmadrid.es, expofarm.es) tiene ese registro, y además Gmail solo muestra el logo si hay un certificado VMC/CMC.
